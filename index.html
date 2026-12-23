@@ -8,69 +8,108 @@
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.2rem; line-height: 1.6; color: #1d2433; }
   h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
   hr { margin: 2.5rem 0; border: none; border-top: 1px solid #ccd; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #dde; padding: .5rem .6rem .5rem 0; }
   .muted { color: #667; font-size: .9rem; }
 </style>
 </head>
 <body>
-
+<p class="muted"><a href="#en">English below</a></p>
 <h1>FRONTBOUND – Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 4 Aralık 2026</p>
-
+<p class="muted">Son güncelleme: 24 Aralık 2026</p>
 <p>Bu politika, Android için yayımlanan <strong>FRONTBOUND</strong> oyununun (paket adı <code>com.haxigames.frontbound</code>)
-kişisel verilerle ilgili uygulamalarını açıklar.</p>
+hangi verileri neden işlediğini açıklar.</p>
 
-<h2>Toplanan veriler</h2>
-<p>FRONTBOUND <strong>hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz.</strong> Oyunda hesap, giriş, reklam,
-analiz (analytics) aracı, çok oyunculu bağlantı veya uygulama içi satın alma yoktur.</p>
+<h2>Hangi veriler, ne için</h2>
+<table>
+<tr><th>Veri</th><th>Neden</th><th>Nerede işlenir</th></tr>
+<tr><td>Rastgele oyuncu numarası; bir Google hesabı seçtiysen o hesabın numarası (Google Play Games kullandıysan Play Games kimliğin). Girişi doğrulamak için Google'ın verdiği imzalı bilgi (adın ve e-posta adresin de içindedir) Unity'nin sunucusuna gider; e-posta adresin oyunda yalnızca senin telefonunda, kısaltılmış olarak gösterilir.</td><td>Seni tanımak, ilerlemeni yeni telefona taşımak. Google hesabı seçmek isteğe bağlıdır; misafir olarak da oynayabilirsin.</td><td>Unity Authentication, Google ile giriş, Google Play Games</td></tr>
+<tr><td>Oyun ilerlemen: kartlar, sandıklar, para birimleri, görevler, oyunda yazdığın komutan adı</td><td>Yedekleme</td><td>Unity Cloud Save</td></tr>
+<tr><td>Çevrimiçi maçlar: oyuncu numaran, komutan adın, desten, maç sonucu, bağlantı için IP adresin</td><td>Eşleştirme, maçı oynatma, sıralama puanı, hileyi önleme</td><td>Unity Lobby, Relay ve Cloud Code. Komutan adını, desteni ve puanını rakibin de görür. Bir maç iki telefon arasında kurulabilir.</td></tr>
+<tr><td>Sıralama: komutan adın, nişanın, bu haftaki zafer sayın</td><td>Sıralama ekranı. Bu ekranı açan <strong>bütün oyuncular görür</strong>; adını Komutan Dosyası'ndan değiştirebilirsin.</td><td>Unity Leaderboards</td></tr>
+<tr><td>Cihaz ve uygulama bütünlüğü sonucu</td><td>Değiştirilmiş uygulamaları ve hileyi tespit etmek</td><td>Google Play Integrity, Unity Cloud Code</td></tr>
+<tr><td>Satın alma kaydı (ürün, sipariş numarası)</td><td>Satın aldığını teslim etmek, sahte siparişi önlemek. Kart bilgini görmeyiz; ödemeyi Google alır.</td><td>Google Play Faturalandırma, Unity</td></tr>
+<tr><td>Reklam kimliği, IP adresi ve ondan çıkarılan yaklaşık konum, cihaz bilgisi, izlenen reklamlar</td><td>Ödüllü reklamlar. Reklam yalnızca sen "izle" dersen gösterilir, ama reklam hizmeti oyun açılınca başlar ve bu bilgileri o andan itibaren işler.</td><td>Unity Ads (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity'nin politikası</a>)</td></tr>
+<tr><td>Çökme raporları, cihaz modeli, işletim sistemi sürümü</td><td>Hataları bulup düzeltmek</td><td>Unity (oyun motorunun teşhis verisi)</td></tr>
+<tr><td>Kullanım verisi: oynanan maçlar ve sonuçları, eğitimde ulaşılan adım, açılan sandıklar, dükkân ziyaretleri, oturum süresi, cihaz modeli, ülke</td><td>Oyunu dengelemek ve zorlanılan yerleri düzeltmek. <strong>Yalnızca izin verirsen</strong> toplanır.</td><td>Unity Analytics</td></tr>
+</table>
+<p>Verilerini satmayız. Tam konumunu, rehberini, fotoğraflarını veya mesajlarını istemeyiz. Yukarıdaki hizmetler
+verileri Avrupa Birliği ve Türkiye dışındaki sunucularda da işleyebilir.</p>
 
-<h2>Cihazda saklananlar</h2>
-<p>Oyun ilerlemen (açılan mangalar, kazanılan künyeler, tamamlanan görevler) ve ayarların (grafik kalitesi, ses düzeyi,
-kare hızı) yalnızca telefonunda, oyunun kendi klasöründe saklanır. Bu bilgiler cihazından dışarı gönderilmez.
-Oyunu kaldırdığında silinirler.</p>
+<h2>Seçimlerin</h2>
+<ul>
+<li><strong>Kullanım verisi:</strong> Oyun ilk açılışta sorar. Ayarlar → Genel → Kullanım Verisi'nden istediğin zaman kapatabilirsin; kapattığında toplanmış verinin silinmesi de istenir.</li>
+<li><strong>Bildirimler:</strong> Hatırlatmalar telefonunun içinde kurulur, sunucudan gönderilmez. Ayarlar → Genel'den kapatabilirsin.</li>
+<li><strong>Reklamlar:</strong> Hiçbir reklam kendiliğinden açılmaz. Reklam kimliğini telefonunun Google ayarlarından silebilir ya da sıfırlayabilirsin.</li>
+</ul>
 
-<h2>İzinler</h2>
-<p>Oyun, Unity oyun motorunun varsayılan olarak eklediği internet iznini ve titreşim iznini içerir. Oyun internet
-üzerinden veri göndermez; titreşim yalnızca oyun içi geri bildirim içindir.</p>
+<h2 id="silme">Hesabını ve verilerini silme</h2>
+<p>Oyunda ana ekranın sol üstündeki adına dokun, açılan <strong>Komutan Dosyası</strong>'nın en altında
+<strong>Hesabımı sil</strong>'i seç. Hesabın, buluttaki ve telefondaki ilerlemen silinir; sıralamadaki satırın sıfırlanır ve adın kaldırılır; izin verdiysen kullanım
+verilerinin silinmesi de istenir. Oyunu kaldırdıysan
+<a href="mailto:haxigamestudio@gmail.com?subject=FRONTBOUND%20hesap%20silme">haxigamestudio@gmail.com</a> adresine
+yazman yeterli.</p>
+<p>Bitmiş maçların, satın almaların ve hile kontrolünün sunucudaki kayıtları, artık hiçbir hesaba ait olmayan rastgele
+oyuncu numarasıyla kalır. Onların da silinmesini istersen, hesabını silmeden önce aynı adrese yaz.</p>
+
+<h2>Ne kadar saklanır</h2>
+<p>İlerlemen ve hesabın, sen silene kadar saklanır. Reklam, çökme ve kullanım verilerini Unity kendi saklama sürelerine göre tutar.</p>
+
+<h2>Haklarının kullanımı</h2>
+<p>Verilerine erişmek, düzeltmek, silmek veya işlenmesine itiraz etmek için aşağıdaki adrese yazabilirsin (KVKK ve GDPR).</p>
 
 <h2>Çocuklar</h2>
-<p>Oyun 13 yaş altındaki çocuklara yönelik değildir ve hiç kimseden veri toplamaz.</p>
+<p>Oyun 13 yaş altındaki çocuklara yönelik değildir. 13 yaş altındaki bir çocuğun verisini işlediğimizi düşünüyorsan bize yaz, silelim.</p>
 
-<h2>Değişiklikler</h2>
-<p>Oyuna veri toplayan bir özellik eklenirse (örneğin reklam veya çevrimiçi skor tablosu) bu sayfa güncellenir ve
-güncelleme tarihi değiştirilir.</p>
-
-<h2>İletişim</h2>
-<p>Sorular için: <strong><a href="mailto:haxigamestudio@gmail.com">haxigamestudio@gmail.com</a></strong></p>
+<h2>Değişiklikler ve iletişim</h2>
+<p>Oyunun veri işleyişi değişirse bu sayfa ve tarihi güncellenir. Sorular için: <a href="mailto:haxigamestudio@gmail.com">haxigamestudio@gmail.com</a></p>
 
 <hr>
 
-<h1>FRONTBOUND – Privacy Policy</h1>
-<p class="muted">Last updated: 4 December 2026</p>
+<h1 id="en">FRONTBOUND – Privacy Policy</h1>
+<p class="muted">Last updated: 24 December 2026</p>
+<p>This policy explains which data <strong>FRONTBOUND</strong> for Android (package <code>com.haxigames.frontbound</code>) processes, and why.</p>
 
-<p>This policy describes how <strong>FRONTBOUND</strong> for Android (package <code>com.haxigames.frontbound</code>)
-handles personal data.</p>
+<h2>What we process, and why</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Processed by</th></tr>
+<tr><td>A random player ID; the ID of your Google account if you chose one (your Play Games ID if you used Google Play Games). To verify the sign-in, the signed information Google provides (it includes your name and e-mail address) is sent to Unity's server; in the game your e-mail address is shown only on your own phone, shortened.</td><td>Recognising you, moving your progress to a new phone. Choosing a Google account is optional; you can play as a guest.</td><td>Unity Authentication, Sign in with Google, Google Play Games</td></tr>
+<tr><td>Game progress: cards, crates, currencies, missions, the commander name you typed</td><td>Backup</td><td>Unity Cloud Save</td></tr>
+<tr><td>Online matches: player ID, commander name, deck, match result, your IP address for the connection</td><td>Matchmaking, running the match, ranking, preventing cheating</td><td>Unity Lobby, Relay and Cloud Code. Your opponent sees your commander name, deck and rating. A match may be hosted between the two phones.</td></tr>
+<tr><td>Leaderboard: commander name, rating, number of wins this week</td><td>The ranking screen. <strong>Every player</strong> who opens it can see this; you can change your name in the Commander's File.</td><td>Unity Leaderboards</td></tr>
+<tr><td>Device and app integrity verdict</td><td>Detecting modified apps and cheating</td><td>Google Play Integrity, Unity Cloud Code</td></tr>
+<tr><td>Purchase record (product, order number)</td><td>Delivering what you bought, preventing forged orders. We never see card details; Google handles payment.</td><td>Google Play Billing, Unity</td></tr>
+<tr><td>Advertising ID, IP address and the approximate location derived from it, device information, ads watched</td><td>Rewarded ads. An ad is shown only when you choose to watch one, but the ad service starts with the game and processes this data from then on.</td><td>Unity Ads (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's policy</a>)</td></tr>
+<tr><td>Crash reports, device model, OS version</td><td>Finding and fixing errors</td><td>Unity (the game engine's diagnostics)</td></tr>
+<tr><td>Usage data: matches and results, tutorial step reached, crates opened, shop visits, session length, device model, country</td><td>Balancing the game and fixing the places where players struggle. Collected <strong>only if you allow it</strong>.</td><td>Unity Analytics</td></tr>
+</table>
+<p>We do not sell your data. We never ask for your precise location, contacts, photos or messages. The services above may process data on servers outside your country.</p>
 
-<h2>Data collected</h2>
-<p>FRONTBOUND <strong>does not collect, store or share any personal data.</strong> The game has no accounts, sign-in,
-advertising, analytics, online multiplayer or in-app purchases.</p>
+<h2>Your choices</h2>
+<ul>
+<li><strong>Usage data:</strong> the game asks on first start. You can switch it off at any time under Settings → General → Usage data; doing so also requests deletion of what was collected.</li>
+<li><strong>Notifications:</strong> reminders are scheduled on your phone, not sent from a server. You can switch them off under Settings → General.</li>
+<li><strong>Ads:</strong> no ad ever starts by itself. You can delete or reset your advertising ID in your phone's Google settings.</li>
+</ul>
 
-<h2>Data stored on the device</h2>
-<p>Your progress and settings are stored only on your phone, in the game's own folder. They are never sent off the
-device and are deleted when you uninstall the game.</p>
+<h2 id="delete">Deleting your account and data</h2>
+<p>In the game, tap your name at the top left of the main screen and choose <strong>Delete my account</strong> at the
+bottom of the <strong>Commander's File</strong>. Your account and your progress in the cloud and on the phone are deleted; if
+you had allowed usage data, its deletion is requested too. If you have already uninstalled the game, write to
+<a href="mailto:haxigamestudio@gmail.com?subject=FRONTBOUND%20account%20deletion">haxigamestudio@gmail.com</a>.</p>
+<p>Server records of finished matches, purchases and cheat checks remain under a random player ID that no longer belongs to any account.
+If you want those deleted too, write to the same address before deleting your account.</p>
 
-<h2>Permissions</h2>
-<p>The game includes the internet permission added by default by the Unity engine and the vibration permission. The
-game does not send data over the internet; vibration is used for in-game feedback only.</p>
+<h2>Retention</h2>
+<p>Your progress and account are kept until you delete them. Unity keeps advertising, crash and usage data for its own retention periods.</p>
+
+<h2>Your rights</h2>
+<p>To access, correct or delete your data, or to object to its processing (GDPR, KVKK), write to the address below.</p>
 
 <h2>Children</h2>
-<p>The game is not directed at children under 13 and collects no data from anyone.</p>
+<p>The game is not directed at children under 13. If you believe we have processed a child's data, write to us and we will delete it.</p>
 
-<h2>Changes</h2>
-<p>If a feature that collects data is ever added (for example ads or online leaderboards), this page will be updated
-and its date changed.</p>
-
-<h2>Contact</h2>
-<p>Questions: <strong><a href="mailto:haxigamestudio@gmail.com">haxigamestudio@gmail.com</a></strong></p>
-
+<h2>Changes and contact</h2>
+<p>If the way the game handles data changes, this page and its date are updated. Questions: <a href="mailto:haxigamestudio@gmail.com">haxigamestudio@gmail.com</a></p>
 </body>
 </html>
